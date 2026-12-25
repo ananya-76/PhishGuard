@@ -1,6 +1,6 @@
 # PhishGuard - Phishing Awareness Program
 
-A web-based phishing awareness training module developed as part of the CodSoft Cyber Security Internship - Task 2.
+A web-based phishing awareness training module developed as part of the CodSoft Cyber Security Internship  - Task 2.
 
 ## About
 
